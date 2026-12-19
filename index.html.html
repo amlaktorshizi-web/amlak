@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>استراتژیست معاملات املاک ترشیزی — منطقه ۱ مشهد</title>
+
+  <!-- PWA & iOS Safari Meta Tags -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="املاک ترشیزی" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Inline SVG App Icon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1220'/%3E%3Cpath d='M20 78h60M28 78V34l22-12v56M72 78V46L50 34' stroke='%23d4af37' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='50' cy='50' r='5' fill='%2310b981'/%3E%3C/svg%3E" />
+
+  <!-- Vazirmatn Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'Tahoma', 'sans-serif'] },
+          colors: {
+            navy: { 950: '#070c17', 900: '#0b1220', 800: '#111a2e', 700: '#1e293b' },
+            gold: { 300: '#fde047', 400: '#eab308', 500: '#d4af37', 600: '#a16207' },
+            emerald: { 400: '#34d399', 500: '#10b981', 600: '#059669' }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    * { -webkit-tap-highlight-color: transparent; box-sizing: border-box; }
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      background-color: #0b1220;
+      color: #f8fafc;
+      margin: 0;
+      padding: 0;
+      height: 100dvh;
+      overflow: hidden;
+      background-image:
+        radial-gradient(circle at 92% 8%, rgba(212, 175, 55, 0.09), transparent 36%),
+        radial-gradient(circle at 8% 92%, rgba(16, 185, 129, 0.07), transparent 36%);
+    }
+
+    .glass {
+      background: rgba(17, 26, 46, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .glass-strong {
+      background: rgba(11, 18, 32, 0.95);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .input-dark {
+      background: rgba(7, 12, 23, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #f8fafc;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .input-dark:focus {
+      outline: none;
+      border-color: #d4af37;
+      box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.22);
+    }
+
+    .scroll-thin::-webkit-scrollbar { width: 5px; height: 5px; }
+    .scroll-thin::-webkit-scrollbar-track { background: transparent; }
+    .scroll-thin::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); border-radius: 99px; }
+
+    @keyframes pulse-rec {
+      0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.75); }
+      70% { box-shadow: 0 0 0 12px rgba(239, 68, 68, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+    }
+    .rec-active { animation: pulse-rec 1.2s infinite; background-color: #ef4444 !important; color: #fff !important; border-color: #f87171 !important; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade { animation: fadeUp 0.22s ease-out forwards; }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="flex flex-col h-[100dvh]">
+
+  <!-- ==================== TOP STICKY HEADER ==================== -->
+  <header class="glass-strong z-30 px-3 sm:px-5 py-2.5 flex items-center justify-between border-b border-white/10 shrink-0 gap-2">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-navy-950 shadow-lg shadow-gold-500/20 shrink-0">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01" />
+        </svg>
+      </div>
+      <div class="min-w-0">
+        <h1 class="text-xs sm:text-sm font-extrabold text-white truncate">املاک ترشیزی — منطقه ۱ مشهد</h1>
+        <div class="flex items-center gap-1.5 text-[10px] text-slate-400">
+          <span id="netStatusDot" class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+          <span id="netStatusText" class="truncate">آنلاین • حالت متنی کم‌مصرف</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+      <!-- Prominent Gold API Settings Button -->
+      <button onclick="openModal('apiModal')" class="px-3 py-2 rounded-xl bg-gold-500/15 hover:bg-gold-500/25 border-2 border-gold-400 text-gold-300 text-[11px] sm:text-xs font-extrabold flex items-center gap-1.5 shadow-lg shadow-gold-500/15 active:scale-95 transition">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
+        </svg>
+        <span>تنظیمات API</span>
+      </button>
+
+      <!-- Backup / Restore Button -->
+      <button onclick="openModal('backupModal')" title="بکاپ و بازیابی JSON" class="px-2.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-slate-200 text-[11px] sm:text-xs font-bold flex items-center gap-1.5 active:scale-95 transition">
+        <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+        </svg>
+        <span class="hidden sm:inline">بکاپ</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN LAYOUT ==================== -->
+  <div class="flex-1 flex overflow-hidden relative">
+
+    <!-- DESKTOP SIDEBAR -->
+    <aside class="hidden lg:flex w-60 shrink-0 flex-col border-l border-white/10 bg-navy-950/60 p-3 justify-between">
+      <div class="space-y-1.5">
+        <div class="px-3 py-2 text-[10px] font-bold text-slate-500 uppercase tracking-wider">منوی اصلی</div>
+        <button onclick="switchView('cases')" id="deskNav-cases" class="w-full px-3.5 py-3 rounded-xl text-xs font-bold flex items-center gap-2.5 transition">
+          <span>📁</span><span>پرونده‌ها</span>
+          <span id="deskCaseCount" class="mr-auto px-2 py-0.5 rounded-md bg-white/10 text-[10px]">0</span>
+        </button>
+        <button onclick="switchView('workspace')" id="deskNav-workspace" class="w-full px-3.5 py-3 rounded-xl text-xs font-bold flex items-center gap-2.5 transition">
+          <span>⚖️</span><span>اتاق تحلیل و مذاکره</span>
+        </button>
+        <button onclick="switchView('library')" id="deskNav-library" class="w-full px-3.5 py-3 rounded-xl text-xs font-bold flex items-center gap-2.5 transition">
+          <span>📚</span><span>کتابخانه و سیاست دفتر</span>
+        </button>
+      </div>
+
+      <div class="glass rounded-2xl p-3 space-y-1.5">
+        <div class="text-[10px] text-slate-400">موتور فعال (۱۰۰٪ متنی):</div>
+        <div id="sidebarEngineName" class="text-xs font-extrabold text-gold-400 truncate">حالت دمو / آفلاین</div>
+        <div class="text-[10px] text-emerald-400">⚡ حداکثر ۶ پیام اخیر ارسال می‌شود</div>
+        <button onclick="openModal('apiModal')" class="w-full mt-1 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-[10px] font-bold text-slate-300 transition">تغییر موتور یا کلید</button>
+      </div>
+    </aside>
+
+    <!-- ==================== VIEW 1: CASES (پرونده‌ها) ==================== -->
+    <section id="view-cases" class="flex-1 flex flex-col overflow-hidden p-3 sm:p-5 pb-20 lg:pb-5 max-w-5xl mx-auto w-full">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 shrink-0">
+        <div>
+          <h2 class="text-base sm:text-lg font-extrabold text-white">پرونده‌های معاملاتی</h2>
+          <p class="text-[11px] text-slate-400">ذخیره خودکار آفلاین • هر پرونده شامل تاریخچه مذاکره و آرشیو ویس جلسات است</p>
+        </div>
+        <button onclick="createNewCase()" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-400 text-navy-950 font-extrabold text-xs shadow-lg shadow-gold-500/20 flex items-center justify-center gap-1.5 active:scale-95 transition">
+          <span>+ پرونده جدید</span>
+        </button>
+      </div>
+
+      <div class="mb-3 shrink-0">
+        <input id="caseSearchInput" type="text" oninput="renderCasesList()" placeholder="جستجو در عنوان پرونده، محله یا نوع معامله..." class="input-dark w-full rounded-xl px-3.5 py-2.5 text-xs" />
+      </div>
+
+      <div id="casesListContainer" class="flex-1 overflow-y-auto scroll-thin space-y-2.5 pb-4"></div>
+    </section>
+
+    <!-- ==================== VIEW 2: WORKSPACE (اتاق تحلیل) ==================== -->
+    <section id="view-workspace" class="hidden flex-1 flex flex-col overflow-hidden w-full">
+
+      <!-- Case Header + 6 Layers -->
+      <div class="glass border-b border-white/10 px-3 sm:px-5 py-2.5 shrink-0 space-y-2">
+        <div class="flex items-center justify-between gap-2">
+          <input id="activeCaseTitle" type="text" onchange="updateActiveCaseMeta()" placeholder="عنوان پرونده..." class="bg-transparent text-sm sm:text-base font-extrabold text-white focus:outline-none focus:border-b focus:border-gold-400 flex-1 min-w-0" />
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="toggleVoiceArchiveDrawer()" class="px-2.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-[10px] font-bold text-emerald-300 flex items-center gap-1">
+              <span>🎙️ ویس‌ها</span>
+              <span id="voiceCountBadge" class="px-1.5 py-0.2 rounded bg-emerald-500/25 text-[9px]">0</span>
+            </button>
+            <button onclick="toggleMetaDrawer()" class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-slate-300">
+              جزئیات ▾
+            </button>
+          </div>
+        </div>
+
+        <!-- Collapsible Case Meta -->
+        <div id="caseMetaDrawer" class="hidden grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
+          <div>
+            <label class="text-[10px] text-slate-400 block mb-1">موقعیت مکانی:</label>
+            <input id="activeCaseLocation" type="text" onchange="updateActiveCaseMeta()" class="input-dark w-full rounded-lg px-2.5 py-1.5 text-[11px]" />
+          </div>
+          <div>
+            <label class="text-[10px] text-slate-400 block mb-1">نوع معامله:</label>
+            <select id="activeCaseType" onchange="updateActiveCaseMeta()" class="input-dark w-full rounded-lg px-2.5 py-1.5 text-[11px]">
+              <option value="خرید و فروش">خرید و فروش</option>
+              <option value="مشارکت در ساخت">مشارکت در ساخت</option>
+              <option value="تهاتر">تهاتر</option>
+              <option value="اجاره">اجاره</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-[10px] text-slate-400 block mb-1">مرحله پرونده:</label>
+            <select id="activeCaseStage" onchange="updateActiveCaseMeta()" class="input-dark w-full rounded-lg px-2.5 py-1.5 text-[11px]">
+              <option value="شروع">شروع</option>
+              <option value="چانه‌زنی">چانه‌زنی</option>
+              <option value="نزدیک به قرارداد">نزدیک به قرارداد</option>
+              <option value="بسته شده">بسته شده</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Collapsible Local Session Voice Archive (0 Tokens) -->
+        <div id="voiceArchiveDrawer" class="hidden p-2.5 rounded-xl bg-navy-950/80 border border-emerald-500/25 space-y-2">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <div class="text-[11px] font-extrabold text-emerald-400 flex items-center gap-1.5">
+              <span>🎙️ آرشیو ویس جلسات این پرونده</span>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-[9px] text-emerald-300">ذخیره محلی — به هوش مصنوعی ارسال نمی‌شود</span>
+            </div>
+            <button id="btnRecordSessionVoice" onclick="toggleLocalSessionRecording()" class="px-3 py-1.5 rounded-lg bg-gold-500/20 hover:bg-gold-500/30 border border-gold-400/60 text-gold-300 text-[10px] font-extrabold flex items-center gap-1.5 active:scale-95 transition">
+              <span>⏺ ضبط ویس جلسه (ذخیره آفلاین / ۰ توکن)</span>
+            </button>
+          </div>
+          <div id="voiceArchiveList" class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin"></div>
+        </div>
+
+        <!-- 6 Strategy Layers Chips -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="layersChipBar"></div>
+      </div>
+
+      <!-- Chat / Timeline Feed -->
+      <div id="timelineFeed" class="flex-1 overflow-y-auto scroll-thin p-3 sm:p-5 space-y-3.5"></div>
+
+      <!-- Sticky Bottom Area: 5 Prompt Templates + Text Input -->
+      <div class="glass-strong border-t border-white/10 px-3 sm:px-5 pt-2 pb-20 lg:pb-3 shrink-0 space-y-2">
+
+        <!-- 5 Ready-Made One-Click Prompt Templates -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <button onclick="insertPromptTemplate('challenge')" class="shrink-0 px-2.5 py-1.5 rounded-xl bg-white/5 hover:bg-gold-500/20 border border-white/10 hover:border-gold-400/50 text-[11px] font-bold text-slate-200 active:scale-95 transition">
+            ⚔️ چلنج خریدار و فروشنده
+          </button>
+          <button onclick="insertPromptTemplate('buyer')" class="shrink-0 px-2.5 py-1.5 rounded-xl bg-white/5 hover:bg-gold-500/20 border border-white/10 hover:border-gold-400/50 text-[11px] font-bold text-slate-200 active:scale-95 transition">
+            🎯 محک خریدار
+          </button>
+          <button onclick="insertPromptTemplate('seller')" class="shrink-0 px-2.5 py-1.5 rounded-xl bg-white/5 hover:bg-gold-500/20 border border-white/10 hover:border-gold-400/50 text-[11px] font-bold text-slate-200 active:scale-95 transition">
+            🏠 محک مالک
+          </button>
+          <button onclick="insertPromptTemplate('followup')" class="shrink-0 px-2.5 py-1.5 rounded-xl bg-white/5 hover:bg-gold-500/20 border border-white/10 hover:border-gold-400/50 text-[11px] font-bold text-slate-200 active:scale-95 transition">
+            ➡️ ادامه گفتگو
+          </button>
+          <button id="btnToggleToneRule" onclick="togglePermanentToneRule()" class="shrink-0 px-2.5 py-1.5 rounded-xl border text-[11px] font-extrabold active:scale-95 transition">
+            ⚡ دستور ثابت (لحن): روشن
+          </button>
+        </div>
+
+        <!-- Input Row -->
+        <div class="flex items-end gap-2">
+          <!-- Free Browser Speech-to-Text (0 Tokens) -->
+          <button id="btnLiveStt" onclick="toggleLiveSpeechToText()" title="تایپ صوتی فارسی (رایگان / ۰ توکن)" class="shrink-0 w-10 h-10 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-emerald-400 flex items-center justify-center active:scale-95 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+            </svg>
+          </button>
+
+          <!-- Quick Local Session Voice Recorder Button (0 Tokens) -->
+          <button id="btnQuickLocalRec" onclick="toggleLocalSessionRecording()" title="ضبط ویس جلسه (ذخیره محلی آفلاین / ۰ توکن)" class="shrink-0 w-10 h-10 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-gold-400 flex items-center justify-center active:scale-95 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="4" fill="currentColor" />
+              <circle cx="12" cy="12" r="9" />
+            </svg>
+          </button>
+
+          <!-- Main Textarea -->
+          <textarea id="feedbackInput" rows="1" placeholder="متن مذاکره را بنویسید یا از پرامپت‌های آماده بالا انتخاب کنید..." class="input-dark flex-1 rounded-xl px-3 py-2.5 text-xs leading-relaxed resize-none max-h-32" oninput="autoResizeTextarea(this)"></textarea>
+
+          <!-- Submit Text-Only Button -->
+          <button id="submitAnalysisBtn" onclick="submitUserEntry()" class="shrink-0 px-3.5 h-10 rounded-xl bg-gradient-to-r from-gold-500 to-gold-400 text-navy-950 font-extrabold text-xs shadow-lg shadow-gold-500/20 flex items-center gap-1.5 active:scale-95 transition">
+            <span id="submitBtnText">ارسال</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: LIBRARY & POLICY ==================== -->
+    <section id="view-library" class="hidden flex-1 overflow-y-auto scroll-thin p-3 sm:p-5 pb-24 lg:pb-6 max-w-4xl mx-auto w-full space-y-4">
+      <div>
+        <h2 class="text-base sm:text-lg font-extrabold text-white">کتابخانه استراتژیک و قوانین صرفه‌جویی توکن</h2>
+        <p class="text-[11px] text-slate-400 mt-0.5">تمامی تحلیل‌ها ۱۰۰٪ متنی هستند و فقط ۶ پیام آخر برای کاهش حداکثری مصرف توکن ارسال می‌شود.</p>
+      </div>
+
+      <!-- Permanent Tone & Token-Saving Rule Box -->
+      <div class="glass rounded-2xl p-4 space-y-2 border-r-4 border-r-emerald-500">
+        <div class="flex items-center justify-between">
+          <h3 class="text-xs font-extrabold text-emerald-400">⚡ دستور ثابت صرفه‌جویی توکن و لحن (فعال به‌صورت پیش‌فرض)</h3>
+          <span id="libToneStatus" class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold">روشن</span>
+        </div>
+        <p class="text-xs text-slate-200 leading-relaxed bg-navy-950/60 p-3 rounded-xl border border-white/5">
+          «همیشه کوتاه، عملی و به فارسی روان جواب بده، بدون اغراق و غلو، هیچ‌وقت تخفیف بی‌دلیل پیشنهاد نده، و آخر هر جواب یک جمله آماده و دقیق برای گفتن به مشتری بنویس.»
+        </p>
+      </div>
+
+      <!-- 6 Layers Cards -->
+      <div id="libraryCardsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+
+      <!-- Office Policy -->
+      <div class="glass rounded-2xl p-4 space-y-2.5 border-r-4 border-r-gold-500">
+        <div class="flex items-center justify-between">
+          <h3 class="text-xs font-extrabold text-gold-400">📜 سیاست اختصاصی املاک ترشیزی (منطقه ۱ مشهد)</h3>
+          <button onclick="saveOfficePolicy()" class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-[11px] font-bold active:scale-95 transition">ذخیره سیاست</button>
+        </div>
+        <textarea id="officePolicyInput" rows="4" class="input-dark w-full rounded-xl p-3 text-xs leading-relaxed"></textarea>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== MOBILE BOTTOM NAV ==================== -->
+  <nav class="lg:hidden fixed bottom-0 inset-x-0 z-30 glass-strong border-t border-white/10 px-2 py-1.5 grid grid-cols-3 gap-1">
+    <button onclick="switchView('cases')" id="mobNav-cases" class="py-2 rounded-xl text-[11px] font-bold flex flex-col items-center gap-0.5 transition">
+      <span>📁</span><span>پرونده‌ها</span>
+    </button>
+    <button onclick="switchView('workspace')" id="mobNav-workspace" class="py-2 rounded-xl text-[11px] font-bold flex flex-col items-center gap-0.5 transition">
+      <span>⚖️</span><span>اتاق تحلیل</span>
+    </button>
+    <button onclick="switchView('library')" id="mobNav-library" class="py-2 rounded-xl text-[11px] font-bold flex flex-col items-center gap-0.5 transition">
+      <span>📚</span><span>کتابخانه</span>
+    </button>
+  </nav>
+
+  <!-- ==================== MODAL 1: API SETTINGS ==================== -->
+  <div id="apiModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-3">
+    <div class="glass-strong w-full max-w-lg rounded-3xl p-5 space-y-4 max-h-[90dvh] overflow-y-auto scroll-thin animate-fade">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="text-sm font-extrabold text-gold-400">🔑 تنظیمات API (۱۰۰٪ متنی و کم‌مصرف)</h3>
+          <p class="text-[11px] text-slate-400">ذخیره امن در حافظه گوشی شما (LocalStorage)</p>
+        </div>
+        <button onclick="closeModal('apiModal')" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-xs">✕</button>
+      </div>
+
+      <!-- Demo / Offline Simulator Toggle -->
+      <div class="p-3 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-between">
+        <div>
+          <div class="text-xs font-extrabold text-emerald-400">حالت دمو / آفلاین</div>
+          <div class="text-[10px] text-slate-400">تست کامل پرامپت‌ها و پخش صوتی بدون نیاز به کلید API</div>
+        </div>
+        <label class="relative inline-flex items-center cursor-pointer">
+          <input type="checkbox" id="demoModeCheckbox" class="sr-only peer" />
+          <div class="w-11 h-6 bg-white/15 rounded-full peer peer-checked:bg-emerald-500 after:content-[''] after:absolute after:top-0.5 after:right-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:-translate-x-5"></div>
+        </label>
+      </div>
+
+      <!-- Providers -->
+      <div class="space-y-2">
+        <label class="text-xs font-bold text-slate-200">۱. انتخاب سرویس‌دهنده:</label>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          <button onclick="selectApiProvider('openrouter')" id="provBtn-openrouter" class="p-2.5 rounded-xl border text-xs font-bold transition">OpenRouter (رایگان)</button>
+          <button onclick="selectApiProvider('gemini')" id="provBtn-gemini" class="p-2.5 rounded-xl border text-xs font-bold transition">Google Gemini</button>
+          <button onclick="selectApiProvider('openai')" id="provBtn-openai" class="p-2.5 rounded-xl border text-xs font-bold transition">OpenAI</button>
+          <button onclick="selectApiProvider('deepseek')" id="provBtn-deepseek" class="p-2.5 rounded-xl border text-xs font-bold transition">DeepSeek</button>
+          <button onclick="selectApiProvider('claude')" id="provBtn-claude" class="p-2.5 rounded-xl border text-xs font-bold transition col-span-2 sm:col-span-1">Claude</button>
+        </div>
+      </div>
+
+      <!-- Editable Model Input + Quick Chips -->
+      <div class="space-y-1.5">
+        <label class="text-xs font-bold text-slate-200">۲. نام مدل (Model) — قابل تایپ مستقیم:</label>
+        <input id="apiModelInput" type="text" dir="ltr" placeholder="مثلاً: openrouter/free" class="input-dark w-full rounded-xl px-3 py-2.5 text-xs font-mono" />
+        <div class="flex flex-wrap items-center gap-1.5 pt-1" id="modelQuickPicks"></div>
+      </div>
+
+      <!-- API Key + Test Connection -->
+      <div class="space-y-1.5">
+        <div class="flex items-center justify-between">
+          <label class="text-xs font-bold text-slate-200">۳. کلید API:</label>
+          <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300">ارسال ۱۰۰٪ متنی (۰ توکن صوتی)</span>
+        </div>
+        <div class="flex gap-2">
+          <input id="apiKeyInput" type="password" dir="ltr" placeholder="کلید API را اینجا پیست کنید..." class="input-dark flex-1 rounded-xl px-3 py-2.5 text-xs font-mono" />
+          <button id="btnTestConn" onclick="testApiConnection()" class="px-3.5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold shrink-0 active:scale-95 transition">تست اتصال</button>
+        </div>
+        <p id="apiTestResult" class="text-[11px] min-h-[16px]"></p>
+      </div>
+
+      <button onclick="saveApiConfig()" class="w-full py-3 rounded-xl bg-gradient-to-r from-gold-500 to-gold-400 text-navy-950 font-extrabold text-xs shadow-lg active:scale-[0.98] transition">
+        ذخیره و فعال‌سازی تنظیمات
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 2: BACKUP & RESTORE ==================== -->
+  <div id="backupModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-3">
+    <div class="glass-strong w-full max-w-md rounded-3xl p-5 space-y-4 animate-fade">
+      <div class="flex items-center justify-between">
+        <h3 class="text-sm font-extrabold text-gold-400">💾 بکاپ و بازیابی پرونده‌ها</h3>
+        <button onclick="closeModal('backupModal')" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-xs">✕</button>
+      </div>
+
+      <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10 space-y-2.5">
+        <div class="text-xs font-bold text-emerald-400">۱. دانلود بکاپ کامل (Export JSON)</div>
+        <p class="text-[11px] text-slate-400">تمامی پرونده‌ها، پیام‌ها، ویس‌های ذخیره شده محلی و سیاست دفتر در یک فایل JSON ذخیره می‌شود.</p>
+        <button onclick="exportJsonBackup()" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold active:scale-95 transition">
+          دانلود فایل بکاپ JSON
+        </button>
+      </div>
+
+      <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10 space-y-2.5">
+        <div class="text-xs font-bold text-gold-400">۲. بازیابی بکاپ (Import JSON)</div>
+        <div class="flex items-center gap-4 text-[11px] text-slate-300">
+          <label class="flex items-center gap-1.5 cursor-pointer">
+            <input type="radio" name="importMode" value="merge" checked />
+            <span>ادغام با فعلی‌ها</span>
+          </label>
+          <label class="flex items-center gap-1.5 cursor-pointer">
+            <input type="radio" name="importMode" value="overwrite" />
+            <span>جایگزینی کامل</span>
+          </label>
+        </div>
+        <label class="w-full py-2.5 rounded-xl bg-gold-500 text-navy-950 text-xs font-extrabold flex items-center justify-center cursor-pointer active:scale-95 transition">
+          <span>انتخاب فایل بکاپ JSON</span>
+          <input type="file" accept=".json,application/json" class="hidden" onchange="importJsonBackup(event)" />
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-navy-800 border border-gold-400/50 text-white text-xs font-bold shadow-2xl opacity-0 pointer-events-none transition-all duration-300 max-w-[92%] text-center"></div>
+
+  <script>
+    // =========================================================================
+    // 1. DYNAMIC PWA MANIFEST
+    // =========================================================================
+    (function injectManifest() {
+      const manifest = {
+        name: "استراتژیست معاملات املاک ترشیزی — منطقه ۱ مشهد",
+        short_name: "املاک ترشیزی",
+        start_url: ".",
+        display: "standalone",
+        background_color: "#0b1220",
+        theme_color: "#0b1220",
+        dir: "rtl",
+        lang: "fa"
+      };
+      const link = document.createElement('link');
+      link.rel = 'manifest';
+      link.href = URL.createObjectURL(new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' }));
+      document.head.appendChild(link);
+    })();
+
+    // =========================================================================
+    // 2. CONSTANTS: PROMPTS, 6 LAYERS & 5 PROVIDERS
+    // =========================================================================
+    const PERMANENT_TONE_RULE = "همیشه کوتاه، عملی و به فارسی روان جواب بده، بدون اغراق و غلو، هیچ‌وقت تخفیف بی‌دلیل پیشنهاد نده، و آخر هر جواب یک جمله آماده و دقیق برای گفتن به مشتری بنویس.";
+
+    const PROMPT_TEMPLATES = {
+      challenge: `شرایط معامله این است: خریدار می‌خواهد قیمت را [مثلاً ۵٪] پایین‌تر بیاورد و [مثلاً ۵۰٪ نقد + ۵۰٪ چک ۴۵ روزه] بدهد. فروشنده روی قیمت [مثلاً متری یا کل] اصرار دارد ولی عجله برای نقدشوندگی دارد.
+الان به جای هر دو طرف، ۲ راند کوتاه مذاکره واقعی انجام بده:
+۱. بهترین پیشنهاد میانی (قیمت + شرایط پرداخت + موعد تحویل و سند) را بنویس.
+۲. دقیقاً بگو مشاور با چه جمله‌ای هر دو طرف را راضی کند.`,
+
+      buyer: `خریدار این را گفت: «[جمله خریدار؛ مثلاً قیمت بالاست / باید با خانواده‌ام مشورت کنم / جای دیگر ارزان‌تر دیدم]».
+نقش کوچ حرفه‌ای املاک را بگیر و خیلی کوتاه بده:
+۱. انگیزه یا ترس اصلی خریدار چیست؟
+۲. یک پاسخ محترمانه و قانع‌کننده که همین الان به او بگویم.
+۳. یک سوال هوشمند که بفهمم چقدر واقعی و آماده خرید است.`,
+
+      seller: `فروشنده الان این را گفت: «[جمله فروشنده؛ مثلاً قیمت مقطوع است / مشتری نقد بیاور / فعلاً عجله ندارم]».
+مثل یک کوچ مذاکره ملک، کوتاه و کاربردی جواب بده:
+۱. چقدر فروشنده واقعی است (از ۱ تا ۱۰) و چرا؟
+۲. چطور بدون اینکه ناراحت شود، قیمت یا شرایط پرداختش را منعطف کنم؟
+۳. دقیقاً یک جمله آماده بگو که در تماس بعدی به مالک بزنم.`,
+
+      followup: `بر اساس صحبت‌های قبلی، قدم بعدی من چیست؟ یک جمله آماده و کوتاه هم برای گفتن به طرف مقابل بنویس.`
+    };
+
+    const STRATEGY_LAYERS = [
+      { id: 'mashhad1', short: 'منطقه ۱ مشهد', title: '۱. بازار منطقه ۱ مشهد', desc: 'عرف معاملات بلوار ارشاد، دستغیب، بیستون، هاشمیه و سجاد، سند ملکی/آستانه و نقدشوندگی واقعی.' },
+      { id: 'corporate', short: 'سیاست شرکت‌های بزرگ', title: '۲. سیاست شرکت‌های بزرگ', desc: 'شفافیت حقوقی، کنترل ریسک مبایعه‌نامه، چک صیادی، زمان‌بندی تحویل و اعتبار برند دفتر.' },
+      { id: 'power48', short: '۴۸ قانون قدرت', title: '۳. ۴۸ قانون قدرت', desc: 'مدیریت اهرم فشار، پرهیز از نشان دادن عجله و هدایت غیرمستقیم تصمیم طرف مقابل.' },
+      { id: 'strategist', short: 'هنر استراتژیست', title: '۴. هنر استراتژیست', desc: 'پیش‌بینی ۲ حرکت بعدی طرفین و شکستن بن‌بست با تغییر متغیرهای زمان، نقدینگی و تهاتر.' },
+      { id: 'disciplined', short: 'معامله‌گر منضبط', title: '۵. معامله‌گر منضبط', desc: 'کنترل هیجان، پرهیز از ترس از دست دادن معامله و تصمیم‌گیری صرفاً بر پایه اعداد واقعی.' },
+      { id: 'sales', short: 'بازاریابی و فروش', title: '۶. بازاریابی و فروش', desc: 'قاب‌بندی ارزش واقعی ملک، پاسخ مستند به اعتراضات قیمتی و کلوزینگ محترمانه.' }
+    ];
+
+    const AI_PROVIDERS = {
+      openrouter: { name: 'OpenRouter', models: ['openrouter/free', 'google/gemini-2.5-flash'] },
+      gemini: { name: 'Google Gemini', models: ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-3.8-flash'] },
+      openai: { name: 'OpenAI', models: ['gpt-4o-mini', 'gpt-4o'] },
+      deepseek: { name: 'DeepSeek', models: ['deepseek-chat', 'deepseek-reasoner'] },
+      claude: { name: 'Anthropic Claude', models: ['claude-3-5-haiku-latest', 'claude-3-5-sonnet-latest'] }
+    };
+
+    const DEFAULT_OFFICE_POLICY = `سیاست ثابت املاک ترشیزی (منطقه ۱ مشهد):
+1. هیچ قولی بدون استعلام سند و وضعیت چک صیادی داده نمی‌شود.
+2. هدف ما بستن قرارداد امن و برد-برد بدون تخفیف بی‌دلیل است.`;
+
+    // =========================================================================
+    // 3. STATE
+    // =========================================================================
+    const state = {
+      view: 'workspace',
+      isOnline: navigator.onLine,
+      cases: [],
+      activeCaseId: null,
+      officePolicy: DEFAULT_OFFICE_POLICY,
+      permanentToneRuleEnabled: true,
+      aiConfig: {
+        provider: 'openrouter',
+        demoMode: true,
+        models: {
+          openrouter: 'openrouter/free',
+          gemini: 'gemini-2.5-flash',
+          openai: 'gpt-4o-mini',
+          deepseek: 'deepseek-chat',
+          claude: 'claude-3-5-haiku-latest'
+        },
+        keys: { openrouter: '', gemini: '', openai: '', deepseek: '', claude: '' }
+      },
+      editingProvider: 'openrouter',
+      deleteConfirmCaseId: null,
+      // Free Browser Speech-to-Text
+      sttRecognition: null,
+      isSttActive: false,
+      // Local-Only Session Voice Recorder (NEVER sent to AI)
+      mediaRecorder: null,
+      audioChunks: [],
+      isRecordingLocalVoice: false,
+      // Free Browser TTS
+      tts: { activeMsgId: null, isPaused: false, rate: 1 }
+    };
+
+    // =========================================================================
+    // 4. INIT & STORAGE
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      loadFromStorage();
+      setupNetworkListeners();
+      renderLibraryView();
+      updateToneRuleUI();
+      updateHeaderAndSidebar();
+
+      if (state.cases.length === 0) seedDemoCase();
+      openCase(state.cases[0].id, false);
+      switchView('workspace');
+
+      if (window.speechSynthesis) {
+        window.speechSynthesis.getVoices();
+        window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+      }
+    });
+
+    function loadFromStorage() {
+      try {
+        const c = localStorage.getItem('torshizi_cases_v2');
+        if (c) state.cases = JSON.parse(c);
+        const a = localStorage.getItem('torshizi_ai_v2');
+        if (a) Object.assign(state.aiConfig, JSON.parse(a));
+        const p = localStorage.getItem('torshizi_policy_v2');
+        if (p) state.officePolicy = p;
+        const t = localStorage.getItem('torshizi_tone_v2');
+        if (t !== null) state.permanentToneRuleEnabled = t === 'true';
+      } catch (e) {}
+    }
+
+    function saveCases() {
+      try {
+        localStorage.setItem('torshizi_cases_v2', JSON.stringify(state.cases));
+      } catch (e) {
+        showToast('حافظه مرورگر پر شده است. لطفاً بکاپ بگیرید و ویس‌های قدیمی را پاک کنید.', 4500);
+      }
+      renderCasesList();
+      document.getElementById('deskCaseCount').textContent = state.cases.length;
+    }
+
+    function seedDemoCase() {
+      state.cases.unshift({
+        id: 'case_' + Date.now(),
+        title: 'آپارتمان ۱۶۵ متری بلوار ارشاد (نمونه)',
+        location: 'منطقه ۱ مشهد - بلوار ارشاد',
+        dealType: 'خرید و فروش',
+        stage: 'چانه‌زنی',
+        updatedAt: new Date().toLocaleDateString('fa-IR'),
+        activeLayers: STRATEGY_LAYERS.map(l => l.id),
+        voiceMemos: [],
+        entries: [
+          {
+            id: 'msg_init_1',
+            role: 'ai',
+            timestamp: 'خوش‌آمدید',
+            text: `**اتاق تحلیل املاک ترشیزی آماده است**
+برای صرفه‌جویی حداکثری در توکن، تمام ارتباطات هوش مصنوعی **۱۰۰٪ متنی** بوده و حداکثر **۶ پیام آخر** ارسال می‌شود.
+از دکمه‌های آماده پایین (**چلنج خریدار و فروشنده، محک خریدار، محک مالک**) استفاده کنید یا گزارش جلسه را تایپ/دیکته کنید.`
+          }
+        ]
+      });
+      saveCases();
+    }
+
+    function setupNetworkListeners() {
+      const updateNet = () => {
+        state.isOnline = navigator.onLine;
+        const dot = document.getElementById('netStatusDot');
+        const txt = document.getElementById('netStatusText');
+        const btnTxt = document.getElementById('submitBtnText');
+        if (state.isOnline) {
+          dot.className = 'w-2 h-2 rounded-full bg-emerald-400 shrink-0';
+          txt.textContent = state.aiConfig.demoMode ? 'آنلاین (دمو) • ۰ توکن صوتی' : `آنلاین (${AI_PROVIDERS[state.aiConfig.provider].name})`;
+          btnTxt.textContent = 'ارسال';
+        } else {
+          dot.className = 'w-2 h-2 rounded-full bg-amber-400 shrink-0';
+          txt.textContent = 'آفلاین • ذخیره خودکار فعال';
+          btnTxt.textContent = state.aiConfig.demoMode ? 'تحلیل دمو' : 'ذخیره آفلاین';
+        }
+      };
+      window.addEventListener('online', () => { updateNet(); showToast('اینترنت وصل شد. پیام‌های آفلاین آماده ارسال هستند.'); });
+      window.addEventListener('offline', () => { updateNet(); showToast('حالت آفلاین فعال شد. یادداشت‌ها و ویس‌ها محلی ذخیره می‌شوند.'); });
+      updateNet();
+    }
+
+    function updateHeaderAndSidebar() {
+      const name = state.aiConfig.demoMode
+        ? 'حالت دمو / آفلاین'
+        : `${AI_PROVIDERS[state.aiConfig.provider].name} (${state.aiConfig.models[state.aiConfig.provider]})`;
+      document.getElementById('sidebarEngineName').textContent = name;
+      document.getElementById('deskCaseCount').textContent = state.cases.length;
+      document.getElementById('officePolicyInput').value = state.officePolicy;
+      setupNetworkListeners();
+    }
+
+    // =========================================================================
+    // 5. NAVIGATION & UI HELPERS
+    // =========================================================================
+    function switchView(viewName) {
+      state.view = viewName;
+      ['cases', 'workspace', 'library'].forEach(v => {
+        document.getElementById(`view-${v}`).classList.toggle('hidden', v !== viewName);
+        const mob = document.getElementById(`mobNav-${v}`);
+        const desk = document.getElementById(`deskNav-${v}`);
+        const isActive = v === viewName;
+        if (mob) {
+          mob.className = isActive
+            ? 'py-2 rounded-xl text-[11px] font-extrabold bg-gold-500/20 text-gold-400 flex flex-col items-center gap-0.5 transition'
+            : 'py-2 rounded-xl text-[11px] font-bold text-slate-400 flex flex-col items-center gap-0.5 transition';
+        }
+        if (desk) {
+          desk.className = isActive
+            ? 'w-full px-3.5 py-3 rounded-xl text-xs font-extrabold bg-gold-500/15 text-gold-400 border border-gold-500/30 flex items-center gap-2.5 transition'
+            : 'w-full px-3.5 py-3 rounded-xl text-xs font-bold text-slate-400 hover:bg-white/5 flex items-center gap-2.5 transition';
+        }
+      });
+    }
+
+    function openModal(id) {
+      if (id === 'apiModal') {
+        document.getElementById('demoModeCheckbox').checked = state.aiConfig.demoMode;
+        selectApiProvider(state.aiConfig.provider);
+      }
+      document.getElementById(id).classList.remove('hidden');
+    }
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    function toggleMetaDrawer() { document.getElementById('caseMetaDrawer').classList.toggle('hidden'); }
+    function toggleVoiceArchiveDrawer() { document.getElementById('voiceArchiveDrawer').classList.toggle('hidden'); }
+
+    function autoResizeTextarea(el) {
+      el.style.height = 'auto';
+      el.style.height = Math.min(el.scrollHeight, 128) + 'px';
+    }
+
+    function showToast(msg, duration = 3200) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('opacity-0', 'pointer-events-none');
+      t.classList.add('opacity-100');
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => {
+        t.classList.remove('opacity-100');
+        t.classList.add('opacity-0', 'pointer-events-none');
+      }, duration);
+    }
+
+    // =========================================================================
+    // 6. 5 READY-MADE PROMPT TEMPLATES & PERMANENT TONE RULE
+    // =========================================================================
+    function insertPromptTemplate(type) {
+      const inp = document.getElementById('feedbackInput');
+      inp.value = PROMPT_TEMPLATES[type] || '';
+      autoResizeTextarea(inp);
+      inp.focus();
+      showToast('پرامپت آماده در کادر قرار گرفت؛ بخش‌های داخل کروشه را ویرایش و ارسال کنید.');
+    }
+
+    function togglePermanentToneRule() {
+      state.permanentToneRuleEnabled = !state.permanentToneRuleEnabled;
+      localStorage.setItem('torshizi_tone_v2', String(state.permanentToneRuleEnabled));
+      updateToneRuleUI();
+      showToast(state.permanentToneRuleEnabled ? 'دستور ثابت لحن و صرفه‌جویی توکن روشن شد.' : 'دستور ثابت لحن خاموش شد.');
+    }
+
+    function updateToneRuleUI() {
+      const btn = document.getElementById('btnToggleToneRule');
+      const lib = document.getElementById('libToneStatus');
+      if (state.permanentToneRuleEnabled) {
+        btn.className = 'shrink-0 px-2.5 py-1.5 rounded-xl border border-emerald-400/60 bg-emerald-500/20 text-emerald-300 text-[11px] font-extrabold active:scale-95 transition';
+        btn.textContent = '⚡ دستور ثابت (لحن): روشن';
+        if (lib) { lib.textContent = 'روشن'; lib.className = 'text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold'; }
+      } else {
+        btn.className = 'shrink-0 px-2.5 py-1.5 rounded-xl border border-white/10 bg-white/5 text-slate-400 text-[11px] font-bold active:scale-95 transition';
+        btn.textContent = '⚡ دستور ثابت (لحن): خاموش';
+        if (lib) { lib.textContent = 'خاموش'; lib.className = 'text-[10px] px-2 py-0.5 rounded-full bg-white/10 text-slate-400 font-bold'; }
+      }
+    }
+
+    // =========================================================================
+    // 7. CASE MANAGEMENT (CREATE, SWITCH, RENAME, DELETE)
+    // =========================================================================
+    function getActiveCase() { return state.cases.find(c => c.id === state.activeCaseId) || null; }
+
+    function createNewCase() {
+      const newCase = {
+        id: 'case_' + Date.now(),
+        title: 'پرونده جدید معاملاتی',
+        location: 'منطقه ۱ مشهد',
+        dealType: 'خرید و فروش',
+        stage: 'شروع',
+        updatedAt: new Date().toLocaleDateString('fa-IR'),
+        activeLayers: STRATEGY_LAYERS.map(l => l.id),
+        voiceMemos: [],
+        entries: []
+      };
+      state.cases.unshift(newCase);
+      saveCases();
+      openCase(newCase.id, true);
+      document.getElementById('caseMetaDrawer').classList.remove('hidden');
+      showToast('پرونده جدید ایجاد شد.');
+    }
+
+    function openCase(id, goToWorkspace = true) {
+      state.activeCaseId = id;
+      const c = getActiveCase();
+      if (!c) return;
+      if (!Array.isArray(c.voiceMemos)) c.voiceMemos = [];
+      document.getElementById('activeCaseTitle').value = c.title;
+      document.getElementById('activeCaseLocation').value = c.location;
+      document.getElementById('activeCaseType').value = c.dealType;
+      document.getElementById('activeCaseStage').value = c.stage;
+      renderLayerChips();
+      renderVoiceArchive();
+      renderTimeline();
+      if (goToWorkspace) switchView('workspace');
+    }
+
+    function updateActiveCaseMeta() {
+      const c = getActiveCase();
+      if (!c) return;
+      c.title = document.getElementById('activeCaseTitle').value.trim() || 'پرونده بدون عنوان';
+      c.location = document.getElementById('activeCaseLocation').value.trim();
+      c.dealType = document.getElementById('activeCaseType').value;
+      c.stage = document.getElementById('activeCaseStage').value;
+      c.updatedAt = new Date().toLocaleDateString('fa-IR');
+      saveCases();
+    }
+
+    function requestDeleteCase(event, id) {
+      event.stopPropagation();
+      if (state.deleteConfirmCaseId === id) {
+        state.cases = state.cases.filter(c => c.id !== id);
+        state.deleteConfirmCaseId = null;
+        if (state.cases.length === 0) seedDemoCase();
+        if (state.activeCaseId === id) openCase(state.cases[0].id, false);
+        saveCases();
+        showToast('پرونده حذف شد.');
+      } else {
+        state.deleteConfirmCaseId = id;
+        renderCasesList();
+        showToast('برای تایید حذف، دوباره روی دکمه «تایید حذف؟» بزنید.', 3000);
+        setTimeout(() => { if (state.deleteConfirmCaseId === id) { state.deleteConfirmCaseId = null; renderCasesList(); } }, 4000);
+      }
+    }
+
+    function renderCasesList() {
+      const q = (document.getElementById('caseSearchInput')?.value || '').trim().toLowerCase();
+      const container = document.getElementById('casesListContainer');
+      const filtered = state.cases.filter(c =>
+        c.title.toLowerCase().includes(q) || c.location.toLowerCase().includes(q) || c.dealType.toLowerCase().includes(q)
+      );
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="glass rounded-2xl p-8 text-center text-xs text-slate-400">پرونده‌ای یافت نشد.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(c => {
+        const isSelected = c.id === state.activeCaseId;
+        const isConfirming = state.deleteConfirmCaseId === c.id;
+        return `
+          <div onclick="openCase('${c.id}', true)" class="glass rounded-2xl p-3.5 cursor-pointer transition hover:border-gold-400/50 ${isSelected ? 'border-gold-400/60 bg-gold-500/5' : ''}">
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <h3 class="text-xs sm:text-sm font-extrabold text-white truncate">${escapeHtml(c.title)}</h3>
+                <p class="text-[11px] text-slate-400 mt-1 truncate">📍 ${escapeHtml(c.location)} • ${escapeHtml(c.dealType)}</p>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <span class="px-2 py-1 rounded-lg bg-gold-500/15 text-gold-300 text-[10px] font-bold">${escapeHtml(c.stage)}</span>
+                <button onclick="requestDeleteCase(event, '${c.id}')" class="px-2 py-1 rounded-lg ${isConfirming ? 'bg-rose-600 text-white' : 'bg-white/5 text-rose-400 hover:bg-rose-500/20'} text-[10px] font-bold transition">
+                  ${isConfirming ? 'تایید حذف؟' : '🗑️'}
+                </button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between mt-2.5 pt-2 border-t border-white/5 text-[10px] text-slate-500">
+              <span>بروزرسانی: ${c.updatedAt}</span>
+              <span>${c.entries.length} پیام • ${(c.voiceMemos || []).length} ویس محلی</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 8. LOCAL-ONLY SESSION VOICE RECORDER (0 TOKENS — NEVER SENT TO AI)
+    // =========================================================================
+    async function toggleLocalSessionRecording() {
+      const btn1 = document.getElementById('btnRecordSessionVoice');
+      const btn2 = document.getElementById('btnQuickLocalRec');
+      if (state.isRecordingLocalVoice) {
+        state.mediaRecorder.stop();
+        state.isRecordingLocalVoice = false;
+        btn1.classList.remove('rec-active');
+        btn2.classList.remove('rec-active');
+        btn1.innerHTML = '<span>⏺ ضبط ویس جلسه (ذخیره آفلاین / ۰ توکن)</span>';
+        return;
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        state.audioChunks = [];
+        const mime = MediaRecorder.isTypeSupported('audio/webm') ? 'audio/webm' : 'audio/mp4';
+        state.mediaRecorder = new MediaRecorder(stream, { mimeType: mime });
+        state.mediaRecorder.ondataavailable = e => { if (e.data.size > 0) state.audioChunks.push(e.data); };
+        state.mediaRecorder.onstop = async () => {
+          stream.getTracks().forEach(t => t.stop());
+          const blob = new Blob(state.audioChunks, { type: mime });
+          const base64 = await blobToBase64(blob);
+          const c = getActiveCase();
+          if (c) {
+            if (!Array.isArray(c.voiceMemos)) c.voiceMemos = [];
+            c.voiceMemos.unshift({
+              id: 'voice_' + Date.now(),
+              createdAt: new Date().toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' }) + ' - ' + new Date().toLocaleDateString('fa-IR'),
+              mimeType: mime.split(';')[0],
+              base64
+            });
+            saveCases();
+            renderVoiceArchive();
+            document.getElementById('voiceArchiveDrawer').classList.remove('hidden');
+            showToast('ویس جلسه فقط در حافظه گوشی ذخیره شد (۰ توکن مصرف شد).');
+          }
+        };
+        state.mediaRecorder.start();
+        state.isRecordingLocalVoice = true;
+        btn1.classList.add('rec-active');
+        btn2.classList.add('rec-active');
+        btn1.innerHTML = '<span>⏹ توقف و ذخیره محلی ویس</span>';
+        showToast('ضبط محلی ویس جلسه شروع شد... برای توقف دوباره بزنید.');
+      } catch (err) {
+        showToast('دسترسی به میکروفون داده نشد.');
+      }
+    }
+
+    function deleteVoiceMemo(voiceId) {
+      const c = getActiveCase();
+      if (!c) return;
+      c.voiceMemos = (c.voiceMemos || []).filter(v => v.id !== voiceId);
+      saveCases();
+      renderVoiceArchive();
+      showToast('ویس محلی حذف شد.');
+    }
+
+    function renderVoiceArchive() {
+      const c = getActiveCase();
+      const memos = c?.voiceMemos || [];
+      document.getElementById('voiceCountBadge').textContent = memos.length;
+      const list = document.getElementById('voiceArchiveList');
+      if (!memos.length) {
+        list.innerHTML = `<div class="text-[10px] text-slate-500 text-center py-2">هنوز ویس جلسه‌ای برای این پرونده ضبط نشده است.</div>`;
+        return;
+      }
+      list.innerHTML = memos.map(v => `
+        <div class="flex items-center gap-2 p-2 rounded-lg bg-white/5 border border-white/10">
+          <div class="flex-1 min-w-0 space-y-1">
+            <div class="flex items-center justify-between text-[10px]">
+              <span class="text-slate-300 font-bold">🎙️ ${v.createdAt}</span>
+              <span class="text-emerald-400 text-[9px]">ذخیره محلی (۰ توکن)</span>
+            </div>
+            <audio controls class="w-full h-7" src="data:${v.mimeType};base64,${v.base64}"></audio>
+          </div>
+          <button onclick="deleteVoiceMemo('${v.id}')" class="px-2 py-1.5 rounded-lg bg-rose-500/15 text-rose-400 text-[10px] font-bold shrink-0">حذف</button>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // 9. FREE BROWSER SPEECH-TO-TEXT (0 TOKENS)
+    // =========================================================================
+    function toggleLiveSpeechToText() {
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) {
+        showToast('تایپ صوتی زنده در این مرورگر پشتیبانی نمی‌شود.');
+        return;
+      }
+      const btn = document.getElementById('btnLiveStt');
+      if (state.isSttActive) { state.sttRecognition.stop(); return; }
+      state.sttRecognition = new SR();
+      state.sttRecognition.lang = 'fa-IR';
+      state.sttRecognition.interimResults = false;
+      state.sttRecognition.onstart = () => {
+        state.isSttActive = true;
+        btn.classList.add('rec-active');
+        showToast('تایپ صوتی فارسی فعال شد (۰ توکن)... صحبت کنید.');
+      };
+      state.sttRecognition.onresult = (e) => {
+        const txt = e.results[0][0].transcript;
+        const inp = document.getElementById('feedbackInput');
+        inp.value = (inp.value ? inp.value + ' ' : '') + txt;
+        autoResizeTextarea(inp);
+      };
+      state.sttRecognition.onend = () => { state.isSttActive = false; btn.classList.remove('rec-active'); };
+      state.sttRecognition.onerror = () => { state.isSttActive = false; btn.classList.remove('rec-active'); showToast('خطا در تایپ صوتی.'); };
+      state.sttRecognition.start();
+    }
+
+    // =========================================================================
+    // 10. LAYERS, TIMELINE & FREE BROWSER TTS
+    // =========================================================================
+    function renderLayerChips() {
+      const c = getActiveCase();
+      if (!c) return;
+      document.getElementById('layersChipBar').innerHTML = STRATEGY_LAYERS.map(layer => {
+        const active = c.activeLayers.includes(layer.id);
+        return `
+          <button onclick="toggleLayer('${layer.id}')" class="shrink-0 px-2.5 py-1 rounded-lg text-[10px] font-bold border transition ${
+            active ? 'bg-gold-500/20 border-gold-400/60 text-gold-300' : 'bg-white/5 border-white/10 text-slate-500'
+          }">
+            ${active ? '✓ ' : ''}${layer.short}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function toggleLayer(layerId) {
+      const c = getActiveCase();
+      if (!c) return;
+      if (c.activeLayers.includes(layerId)) {
+        if (c.activeLayers.length === 1) { showToast('حداقل یک لایه باید فعال بماند.'); return; }
+        c.activeLayers = c.activeLayers.filter(id => id !== layerId);
+      } else {
+        c.activeLayers.push(layerId);
+      }
+      saveCases();
+      renderLayerChips();
+    }
+
+    function renderLibraryView() {
+      document.getElementById('libraryCardsContainer').innerHTML = STRATEGY_LAYERS.map(l => `
+        <div class="glass rounded-2xl p-4 space-y-1.5">
+          <h3 class="text-xs font-extrabold text-gold-400">${l.title}</h3>
+          <p class="text-[11px] text-slate-300 leading-relaxed">${l.desc}</p>
+        </div>
+      `).join('');
+    }
+
+    function saveOfficePolicy() {
+      state.officePolicy = document.getElementById('officePolicyInput').value.trim() || DEFAULT_OFFICE_POLICY;
+      localStorage.setItem('torshizi_policy_v2', state.officePolicy);
+      showToast('سیاست اختصاصی دفتر ذخیره شد.');
+    }
+
+    function renderTimeline() {
+      const c = getActiveCase();
+      const feed = document.getElementById('timelineFeed');
+      if (!c || !c.entries.length) {
+        feed.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center px-6 opacity-80">
+            <div class="w-14 h-14 rounded-2xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-2xl mb-3">⚖️</div>
+            <h3 class="text-sm font-extrabold text-white mb-1">اتاق تحلیل آماده است</h3>
+            <p class="text-xs text-slate-400 max-w-sm leading-relaxed">یکی از پرامپت‌های آماده پایین را بزنید یا شرایط معامله را تایپ کنید.</p>
+          </div>
+        `;
+        return;
+      }
+
+      feed.innerHTML = c.entries.map(entry => {
+        if (entry.role === 'user') {
+          const isPending = entry.status === 'pending';
+          return `
+            <div class="flex flex-col items-end animate-fade">
+              <div class="max-w-[90%] sm:max-w-[78%] glass rounded-2xl rounded-tl-sm p-3.5 border-l-2 ${isPending ? 'border-l-amber-400' : 'border-l-emerald-500'}">
+                <div class="flex items-center justify-between gap-3 mb-1 text-[10px]">
+                  <span class="font-bold text-emerald-400">👤 پیام شما</span>
+                  <span class="text-slate-500">${entry.timestamp}</span>
+                </div>
+                <p class="text-xs text-slate-100 leading-relaxed whitespace-pre-line">${escapeHtml(entry.text)}</p>
+                ${isPending ? `
+                  <div class="mt-2 pt-2 border-t border-white/10 flex items-center justify-between gap-2">
+                    <span class="text-[10px] text-amber-400 font-bold">⏳ ذخیره آفلاین</span>
+                    <button onclick="analyzePendingEntry('${entry.id}')" class="px-2.5 py-1 rounded-lg bg-gold-500 text-navy-950 text-[10px] font-extrabold">ارسال به هوش مصنوعی</button>
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+          `;
+        }
+
+        const isPlaying = state.tts.activeMsgId === entry.id && !state.tts.isPaused;
+        const isPaused = state.tts.activeMsgId === entry.id && state.tts.isPaused;
+        return `
+          <div class="flex flex-col items-start animate-fade">
+            <div class="max-w-[96%] sm:max-w-[85%] glass rounded-2xl rounded-tr-sm p-4 border-r-4 border-r-gold-500 space-y-2.5">
+              <div class="flex items-center justify-between gap-2 flex-wrap border-b border-white/10 pb-2">
+                <span class="text-[11px] font-extrabold text-gold-400">♟️ تحلیل استراتژیست</span>
+                <div class="flex items-center gap-1.5">
+                  <button onclick="toggleTts('${entry.id}')" class="px-2.5 py-1 rounded-lg ${isPlaying ? 'bg-emerald-500 text-navy-950' : 'bg-white/10 text-slate-200'} text-[10px] font-bold">
+                    ${isPlaying ? '⏸ مکث' : isPaused ? '▶ ادامه' : '🔊 پخش صوتی'}
+                  </button>
+                  ${(isPlaying || isPaused) ? `
+                    <button onclick="stopTts()" class="px-2 py-1 rounded-lg bg-rose-500/20 text-rose-300 text-[10px] font-bold">⏹</button>
+                    <button onclick="cycleTtsRate('${entry.id}')" class="px-2 py-1 rounded-lg bg-white/10 text-gold-300 text-[10px] font-mono font-bold">${state.tts.rate}x</button>
+                  ` : ''}
+                  <button onclick="copyMessageText('${entry.id}')" class="px-2 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300 text-[10px] font-bold">📋 کپی</button>
+                </div>
+              </div>
+              <div class="text-xs text-slate-200 leading-7 whitespace-pre-line">${formatMarkdownText(entry.text)}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      feed.scrollTop = feed.scrollHeight;
+    }
+
+    function toggleTts(msgId) {
+      if (!window.speechSynthesis) { showToast('مرورگر از پخش صوتی پشتیبانی نمی‌کند.'); return; }
+      const entry = getActiveCase()?.entries.find(e => e.id === msgId);
+      if (!entry) return;
+      if (state.tts.activeMsgId === msgId) {
+        if (state.tts.isPaused) { window.speechSynthesis.resume(); state.tts.isPaused = false; }
+        else { window.speechSynthesis.pause(); state.tts.isPaused = true; }
+        renderTimeline();
+        return;
+      }
+      stopTts(false);
+      const utter = new SpeechSynthesisUtterance(entry.text.replace(/[*#•]/g, ''));
+      utter.lang = 'fa-IR';
+      utter.rate = state.tts.rate;
+      const faVoice = window.speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith('fa'));
+      if (faVoice) utter.voice = faVoice;
+      utter.onend = () => { state.tts.activeMsgId = null; state.tts.isPaused = false; renderTimeline(); };
+      utter.onerror = () => { state.tts.activeMsgId = null; state.tts.isPaused = false; renderTimeline(); };
+      state.tts.activeMsgId = msgId;
+      state.tts.isPaused = false;
+      window.speechSynthesis.speak(utter);
+      renderTimeline();
+    }
+
+    function stopTts(rerender = true) {
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
+      state.tts.activeMsgId = null;
+      state.tts.isPaused = false;
+      if (rerender) renderTimeline();
+    }
+
+    function cycleTtsRate(msgId) {
+      state.tts.rate = state.tts.rate === 1 ? 1.25 : 1;
+      stopTts(false);
+      toggleTts(msgId);
+    }
+
+    function copyMessageText(msgId) {
+      const entry = getActiveCase()?.entries.find(e => e.id === msgId);
+      if (!entry) return;
+      const ta = document.createElement('textarea');
+      ta.value = entry.text;
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('متن کپی شد.');
+    }
+
+    // =========================================================================
+    // 11. 100% TEXT-ONLY AI SUBMISSION (MAX LAST 6 MESSAGES)
+    // =========================================================================
+    async function submitUserEntry() {
+      const c = getActiveCase();
+      if (!c) return;
+      const inp = document.getElementById('feedbackInput');
+      const text = inp.value.trim();
+      if (!text) { showToast('لطفاً متنی بنویسید یا از پرامپت‌های آماده انتخاب کنید.'); return; }
+
+      const entry = {
+        id: 'msg_' + Date.now(),
+        role: 'user',
+        text,
+        timestamp: new Date().toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' }),
+        status: (!state.isOnline && !state.aiConfig.demoMode) ? 'pending' : 'analyzed'
+      };
+
+      c.entries.push(entry);
+      c.updatedAt = new Date().toLocaleDateString('fa-IR');
+      inp.value = '';
+      inp.style.height = 'auto';
+      saveCases();
+      renderTimeline();
+
+      if (entry.status === 'pending') {
+        showToast('یادداشت آفلاین ذخیره شد. پس از اتصال دکمه «ارسال به هوش مصنوعی» را بزنید.');
+        return;
+      }
+      await runStrategicAnalysis(c);
+    }
+
+    async function analyzePendingEntry(entryId) {
+      const c = getActiveCase();
+      const entry = c?.entries.find(e => e.id === entryId);
+      if (!entry) return;
+      if (!state.isOnline && !state.aiConfig.demoMode) { showToast('هنوز آفلاین هستید.'); return; }
+      entry.status = 'analyzed';
+      saveCases();
+      renderTimeline();
+      await runStrategicAnalysis(c);
+    }
+
+    async function runStrategicAnalysis(caseObj) {
+      const btn = document.getElementById('submitAnalysisBtn');
+      const btnTxt = document.getElementById('submitBtnText');
+      btn.disabled = true;
+      btnTxt.textContent = 'در حال تحلیل...';
+
+      const activeLayerNames = STRATEGY_LAYERS
+        .filter(l => caseObj.activeLayers.includes(l.id))
+        .map(l => l.short)
+        .join('، ');
+
+      const systemPrompt = `تو استراتژیست ارشد معاملات املاک (املاک ترشیزی — منطقه ۱ مشهد) هستی.
+${state.permanentToneRuleEnabled ? PERMANENT_TONE_RULE : ''}
+مشخصات پرونده: ${caseObj.title} | ${caseObj.location} | ${caseObj.dealType} | مرحله: ${caseObj.stage}
+لایه‌های فعال: ${activeLayerNames}
+سیاست دفتر: ${state.officePolicy}`;
+
+      // TOKEN-SAVING: Send ONLY the last 6 messages (text-only)
+      const recentMessages = caseObj.entries.slice(-6).map(e => ({
+        role: e.role === 'user' ? 'user' : 'assistant',
+        content: e.text
+      }));
+
+      try {
+        const reply = await callUnifiedTextAI({ system: systemPrompt, messages: recentMessages });
+        caseObj.entries.push({
+          id: 'ai_' + Date.now(),
+          role: 'ai',
+          text: reply,
+          timestamp: new Date().toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' })
+        });
+        saveCases();
+        renderTimeline();
+      } catch (err) {
+        showToast('خطا: ' + err.message, 4500);
+      } finally {
+        btn.disabled = false;
+        btnTxt.textContent = state.isOnline ? 'ارسال' : 'ذخیره آفلاین';
+      }
+    }
+
+    // =========================================================================
+    // 12. API HUB & TEXT-ONLY ROUTER
+    // =========================================================================
+    function selectApiProvider(prov) {
+      state.editingProvider = prov;
+      Object.keys(AI_PROVIDERS).forEach(p => {
+        const b = document.getElementById(`provBtn-${p}`);
+        b.className = p === prov
+          ? 'p-2.5 rounded-xl border border-gold-400 bg-gold-500/20 text-gold-300 text-xs font-extrabold transition'
+          : 'p-2.5 rounded-xl border border-white/10 bg-white/5 text-slate-400 text-xs font-bold transition';
+      });
+
+      const modelInp = document.getElementById('apiModelInput');
+      modelInp.value = state.aiConfig.models[prov] || AI_PROVIDERS[prov].models[0];
+
+      document.getElementById('modelQuickPicks').innerHTML =
+        `<span class="text-[10px] text-slate-400 ml-1">انتخاب سریع:</span>` +
+        AI_PROVIDERS[prov].models.map(m => `
+          <button type="button" onclick="document.getElementById('apiModelInput').value='${m}'" class="px-2 py-1 rounded-lg bg-white/5 hover:bg-gold-500/20 border border-white/10 hover:border-gold-400/50 text-[10px] font-mono text-gold-300 transition">
+            ${m}
+          </button>
+        `).join('');
+
+      document.getElementById('apiKeyInput').value = state.aiConfig.keys[prov] || '';
+      document.getElementById('apiTestResult').textContent = '';
+    }
+
+    function saveApiConfig() {
+      const p = state.editingProvider;
+      state.aiConfig.provider = p;
+      state.aiConfig.demoMode = document.getElementById('demoModeCheckbox').checked;
+      state.aiConfig.models[p] = document.getElementById('apiModelInput').value.trim() || AI_PROVIDERS[p].models[0];
+      state.aiConfig.keys[p] = document.getElementById('apiKeyInput').value.trim();
+      localStorage.setItem('torshizi_ai_v2', JSON.stringify(state.aiConfig));
+      updateHeaderAndSidebar();
+      closeModal('apiModal');
+      showToast('تنظیمات API ذخیره و فعال شد.');
+    }
+
+    async function testApiConnection() {
+      const p = state.editingProvider;
+      state.aiConfig.models[p] = document.getElementById('apiModelInput').value.trim() || AI_PROVIDERS[p].models[0];
+      state.aiConfig.keys[p] = document.getElementById('apiKeyInput').value.trim();
+
+      const resEl = document.getElementById('apiTestResult');
+      const btn = document.getElementById('btnTestConn');
+      btn.disabled = true;
+      resEl.className = 'text-[11px] text-gold-400';
+      resEl.textContent = 'در حال تست اتصال...';
+
+      try {
+        const out = await callUnifiedTextAI({
+          system: 'فقط بنویس: متصل شد',
+          messages: [{ role: 'user', content: 'تست' }],
+          forceProvider: p,
+          bypassDemo: true
+        });
+        resEl.className = 'text-[11px] text-emerald-400 font-bold';
+        resEl.textContent = '✅ موفق: ' + out.slice(0, 35);
+      } catch (err) {
+        resEl.className = 'text-[11px] text-rose-400';
+        resEl.textContent = '❌ خطا: ' + err.message;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function callUnifiedTextAI({ system, messages, forceProvider = null, bypassDemo = false }) {
+      if (state.aiConfig.demoMode && !bypassDemo) {
+        await new Promise(r => setTimeout(r, 500));
+        return `**تحلیل کوتاه (حالت دمو — ۰ توکن)**
+۱. **وضعیت فعلی:** طرف مقابل در حال سنجش خط قرمز شماست؛ بدون عجله و بدون دادن تخفیف مستقیم، تمرکز را روی شرایط پرداخت و زمان تحویل بگذارید.
+۲. **قدم بعدی:** به جای چانه‌زنی روی عدد کل، دو گزینه پرداختی مشخص (نقد بیشتر در برابر تخفیف جزئی، یا چک کوتاه‌مدت روی قیمت فعلی) روی میز بگذارید.
+
+**جمله آماده برای گفتن به مشتری:**
+«برای اینکه معامله به نفع هر دو طرف جمع شود، اگر بخش نقدینگی را این هفته قطعی کنید، من روی زمان‌بندی چک با مالک مذاکره می‌کنم تا به عدد منطقی برسیم.»`;
+      }
+
+      const prov = forceProvider || state.aiConfig.provider;
+      const model = state.aiConfig.models[prov];
+      const key = state.aiConfig.keys[prov] || '';
+      if (!key) throw new Error(`کلید API برای ${AI_PROVIDERS[prov].name} وارد نشده است.`);
+
+      if (prov === 'gemini') {
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`;
+        const contents = messages.map(m => ({
+          role: m.role === 'assistant' ? 'model' : 'user',
+          parts: [{ text: m.content }]
+        }));
+        const resp = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ contents, systemInstruction: { parts: [{ text: system }] } })
+        });
+        if (!resp.ok) {
+          const e = await resp.json().catch(() => ({}));
+          throw new Error(e.error?.message || `خطای Gemini (${resp.status})`);
+        }
+        const data = await resp.json();
+        return data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || 'پاسخی دریافت نشد.';
+      }
+
+      if (prov === 'openrouter' || prov === 'openai' || prov === 'deepseek') {
+        const endpoints = {
+          openrouter: 'https://openrouter.ai/api/v1/chat/completions',
+          openai: 'https://api.openai.com/v1/chat/completions',
+          deepseek: 'https://api.deepseek.com/chat/completions'
+        };
+        const headers = { 'Content-Type': 'application/json', 'Authorization': `Bearer ${key}` };
+        if (prov === 'openrouter') {
+          headers['HTTP-Referer'] = window.location.origin;
+          headers['X-Title'] = 'Amlak Torshizi Strategist';
+        }
+        const resp = await fetch(endpoints[prov], {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            model,
+            messages: [{ role: 'system', content: system }, ...messages]
+          })
+        });
+        if (!resp.ok) {
+          const e = await resp.json().catch(() => ({}));
+          throw new Error(e.error?.message || `خطای ${AI_PROVIDERS[prov].name} (${resp.status})`);
+        }
+        const data = await resp.json();
+        return data.choices?.[0]?.message?.content?.trim() || 'پاسخی دریافت نشد.';
+      }
+
+      if (prov === 'claude') {
+        const resp = await fetch('https://api.anthropic.com/v1/messages', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-api-key': key,
+            'anthropic-version': '2023-06-01',
+            'anthropic-dangerous-direct-browser-access': 'true'
+          },
+          body: JSON.stringify({ model, max_tokens: 1000, system, messages })
+        });
+        if (!resp.ok) throw new Error(`خطای Claude (${resp.status})`);
+        const data = await resp.json();
+        return data.content?.[0]?.text?.trim() || 'پاسخی دریافت نشد.';
+      }
+    }
+
+    // =========================================================================
+    // 13. BACKUP & RESTORE
+    // =========================================================================
+    function exportJsonBackup() {
+      const payload = {
+        app: 'AmlakTorshiziStrategist',
+        version: '2.0',
+        exportedAt: new Date().toISOString(),
+        officePolicy: state.officePolicy,
+        cases: state.cases
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `amlak_torshizi_backup_${Date.now()}.json`;
+      a.click();
+      showToast('فایل بکاپ JSON دانلود شد.');
+    }
+
+    function importJsonBackup(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const mode = document.querySelector('input[name="importMode"]:checked')?.value || 'merge';
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const data = JSON.parse(e.target.result);
+          if (!Array.isArray(data.cases)) throw new Error('فایل نامعتبر است.');
+          if (mode === 'overwrite') state.cases = data.cases;
+          else {
+            const ids = new Set(state.cases.map(c => c.id));
+            data.cases.forEach(c => { if (!ids.has(c.id)) state.cases.push(c); });
+          }
+          if (data.officePolicy) {
+            state.officePolicy = data.officePolicy;
+            localStorage.setItem('torshizi_policy_v2', state.officePolicy);
+          }
+          saveCases();
+          updateHeaderAndSidebar();
+          if (state.cases.length) openCase(state.cases[0].id, false);
+          closeModal('backupModal');
+          showToast('بازیابی بکاپ با موفقیت انجام شد.');
+        } catch (err) {
+          showToast('خطا در خواندن فایل بکاپ.');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
+    }
+
+    // Helpers
+    function blobToBase64(blob) {
+      return new Promise((resolve, reject) => {
+        const r = new FileReader();
+        r.onloadend = () => resolve(r.result.split(',')[1]);
+        r.onerror = reject;
+        r.readAsDataURL(blob);
+      });
+    }
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+    function formatMarkdownText(str) {
+      return escapeHtml(str).replace(/\*\*(.*?)\*\*/g, '<strong class="text-gold-300 font-extrabold">$1</strong>');
+    }
+  </script>
+</body>
+</html>
